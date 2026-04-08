@@ -1,0 +1,954 @@
+newmtl Union4Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00172388 0.00172388 0.00172388 
+
+d 1
+
+Ns 255
+
+map_Ka Pole3_diff.png
+map_Kd Pole3_diff.png
+map_d Pole3_diff.png
+
+map_Bump Pole3_nmap.png
+
+map_Ns Pole3_spec.png
+
+newmtl Stone755Mtl
+Material Color
+Ka 0.851252 0.827726 0.827726
+Kd 0.851252 0.827726 0.827726
+Ks 0.567501 0.551817 0.551817 
+
+d 1
+
+Ns 255
+
+map_Ka Pole3_diff.png
+map_Kd Pole3_diff.png
+map_d Pole3_diff.png
+
+map_Bump Pole3_nmap.png
+
+map_Ns Pole3_spec.png
+
+newmtl Union3Mtl
+Material Color
+Ka 0.851252 0.827726 0.827726
+Kd 0.851252 0.827726 0.827726
+Ks 0.337162 0.327844 0.327844 
+
+d 0.301961
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Stone752Mtl
+Material Color
+Ka 0.560499 0.0169881 0.00775103
+Kd 0.560499 0.0169881 0.00775103
+Ks 0.373666 0.0113254 0.00516735 
+
+d 1
+
+Ns 255
+
+map_Ka Pole3_diff.png
+map_Kd Pole3_diff.png
+map_d Pole3_diff.png
+
+map_Bump Pole3_nmap.png
+
+map_Ns Pole3_spec.png
+
+newmtl Grass29Mtl
+Material Color
+Ka 0.14198 0.0477758 0.0169881
+Kd 0.14198 0.0477758 0.0169881
+Ks 0.00946535 0.00318505 0.00113254 
+
+d 1
+
+Ns 0
+
+map_Ka Pole1_diff.png
+map_Kd Pole1_diff.png
+map_d Pole1_diff.png
+
+map_Bump Pole1_nmap.png
+
+map_Ns Pole1_spec.png
+
+newmtl Stone447Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.0180997 0.0165297 0.0176999 
+
+d 1
+
+Ns 0
+
+map_Ka Lightpart1_diff.png
+map_Kd Lightpart1_diff.png
+map_d Lightpart1_diff.png
+
+map_Bump Lightpart1_nmap.png
+
+map_Ns Lightpart1_spec.png
+
+newmtl Stone412Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.000308649 0.000815854 0.00136104 
+
+d 1
+
+Ns 0
+
+map_Ka Part16_diff.png
+map_Kd Part16_diff.png
+map_d Part16_diff.png
+
+map_Bump Part16_nmap.png
+
+map_Ns Part16_spec.png
+
+newmtl Water5Mtl
+Material Color
+Ka 0 0.280124 0.339223
+Kd 0 0.280124 0.339223
+Ks 0 0.110951 0.134359 
+
+d 0.901961
+
+Ns 255
+
+map_Bump Water1_nmap.png
+
+map_Ns Water1_spec.png
+
+newmtl Stone750Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.235827 0.242403 0.280339 
+
+d 1
+
+Ns 255
+
+map_Ka Pole3_diff.png
+map_Kd Pole3_diff.png
+map_d Pole3_diff.png
+
+map_Bump Pole3_nmap.png
+
+map_Ns Pole3_spec.png
+
+newmtl Water2Mtl
+Material Color
+Ka 0.708298 0.242796 0.197516
+Kd 0.708298 0.242796 0.197516
+Ks 0.280542 0.0961664 0.078232 
+
+d 0.4
+
+Ns 255
+
+map_Bump Water1_nmap.png
+
+map_Ns Water1_spec.png
+
+newmtl Water1Mtl
+Material Color
+Ka 0.708298 0.242796 0.197516
+Kd 0.708298 0.242796 0.197516
+Ks 0.280542 0.0961664 0.078232 
+
+d 0.501961
+
+Ns 255
+
+map_Bump Water1_nmap.png
+
+map_Ns Water1_spec.png
+
+newmtl Stone446Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0161167 0.0159 0.016555 
+
+d 1
+
+Ns 0
+
+map_Ka Part16_diff.png
+map_Kd Part16_diff.png
+map_d Part16_diff.png
+
+map_Bump Part16_nmap.png
+
+map_Ns Part16_spec.png
+
+newmtl Stone411Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.00782688 0.00714798 0.00765401 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part27Mtl
+Material Color
+Ka 0.579547 0.666117 0.781751
+Kd 0.579547 0.666117 0.781751
+Ks 0.579547 0.666117 0.781751 
+
+d 0.2
+
+Ns 0
+
+map_Ka Part27_diff.png
+map_Kd Part27_diff.png
+map_d Part27_diff.png
+
+map_Bump Part27_nmap.png
+
+map_Ns Part27_spec.png
+
+newmtl Stone398Mtl
+Material Color
+Ka 0.722672 0.511398 0.22331
+Kd 0.722672 0.511398 0.22331
+Ks 0.0453442 0.0320877 0.0140116 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Stone203Mtl
+Material Color
+Ka 0.157281 0.325037 0.598942
+Kd 0.157281 0.325037 0.598942
+Ks 0.0098686 0.0203945 0.0375807 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Window16Mtl
+Material Color
+Ka 0.464741 0.65237 0.781751
+Kd 0.464741 0.65237 0.781751
+Ks 0.067433 0.0946576 0.11343 
+
+d 1
+
+Ns 0
+
+map_Ka Lightpart1_diff.png
+map_Kd Lightpart1_diff.png
+map_d Lightpart1_diff.png
+
+map_Bump Lightpart1_nmap.png
+
+map_Ns Lightpart1_spec.png
+
+newmtl Window10Mtl
+Material Color
+Ka 1 0.612066 0.325037
+Kd 1 0.612066 0.325037
+Ks 0.145098 0.0888095 0.0471622 
+
+d 1
+
+Ns 0
+
+map_Ka Lightpart1_diff.png
+map_Kd Lightpart1_diff.png
+map_d Lightpart1_diff.png
+
+map_Bump Lightpart1_nmap.png
+
+map_Ns Lightpart1_spec.png
+
+newmtl Leaf8Mtl
+Material Color
+Ka 0.0160677 0.0581872 0.022013
+Kd 0.0160677 0.0581872 0.022013
+Ks 0.000441074 0.0015973 0.000604278 
+
+d 1
+
+Ns 0
+
+map_Ka Leaf1_diff.png
+map_Kd Leaf1_diff.png
+map_d Leaf1_diff.png
+
+map_Bump Leaf1_nmap.png
+
+map_Ns Leaf1_spec.png
+
+newmtl Stone202Mtl
+Material Color
+Ka 0.00715504 0.018913 0.0315514
+Kd 0.00715504 0.018913 0.0315514
+Ks 0.000477002 0.00126087 0.00210343 
+
+d 1
+
+Ns 0
+
+map_Ka Pole1_diff.png
+map_Kd Pole1_diff.png
+map_d Pole1_diff.png
+
+map_Bump Pole1_nmap.png
+
+map_Ns Pole1_spec.png
+
+newmtl Window4Mtl
+Material Color
+Ka 0.157281 0.325037 0.598942
+Kd 0.157281 0.325037 0.598942
+Ks 0.0228211 0.0471622 0.0869053 
+
+d 1
+
+Ns 0
+
+map_Ka Lightpart1_diff.png
+map_Kd Lightpart1_diff.png
+map_d Lightpart1_diff.png
+
+map_Bump Lightpart1_nmap.png
+
+map_Ns Lightpart1_spec.png
+
+newmtl Leaf129Mtl
+Material Color
+Ka 0.560499 0.0169881 0.00775103
+Kd 0.560499 0.0169881 0.00775103
+Ks 0.0153863 0.000466339 0.000212773 
+
+d 0.901961
+
+Ns 0
+
+map_Ka Leaf1_diff.png
+map_Kd Leaf1_diff.png
+map_d Leaf1_diff.png
+
+map_Bump Leaf1_nmap.png
+
+map_Ns Leaf1_spec.png
+
+newmtl Pole3Mtl
+Material Color
+Ka 0.618686 0.618686 0.618686
+Kd 0.618686 0.618686 0.618686
+Ks 0.412457 0.412457 0.412457 
+
+d 1
+
+Ns 255
+
+map_Ka Pole3_diff.png
+map_Kd Pole3_diff.png
+map_d Pole3_diff.png
+
+map_Bump Pole3_nmap.png
+
+map_Ns Pole3_spec.png
+
+newmtl Stone3Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Pole1Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.00831606 0.00759473 0.00813238 
+
+d 1
+
+Ns 0
+
+map_Ka Pole1_diff.png
+map_Kd Pole1_diff.png
+map_d Pole1_diff.png
+
+map_Bump Pole1_nmap.png
+
+map_Ns Pole1_spec.png
+
+newmtl Leaf131Mtl
+Material Color
+Ka 0.315763 0 0
+Kd 0.315763 0 0
+Ks 0.008668 0 0 
+
+d 0.901961
+
+Ns 0
+
+map_Ka Leaf1_diff.png
+map_Kd Leaf1_diff.png
+map_d Leaf1_diff.png
+
+map_Bump Leaf1_nmap.png
+
+map_Ns Leaf1_spec.png
+
+newmtl Pole5Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.0831606 0.0759473 0.0813238 
+
+d 1
+
+Ns 255
+
+map_Ka Pole3_diff.png
+map_Kd Pole3_diff.png
+map_d Pole3_diff.png
+
+map_Bump Pole3_nmap.png
+
+map_Ns Pole3_spec.png
+
+newmtl Bulb1Mtl
+Material Color
+Ka 0.320382 0.547994 0.715465
+Kd 0.320382 0.547994 0.715465
+Ks 0.0288972 0.0494269 0.0645322 
+
+d 1
+
+Ns 0
+
+newmtl Stone740Mtl
+Material Color
+Ka 0.409826 0.0891935 0
+Kd 0.409826 0.0891935 0
+Ks 0.0128573 0.00279823 0 
+
+d 1
+
+Ns 0
+
+map_Ka Stone740_diff.png
+map_Kd Stone740_diff.png
+map_d Stone740_diff.png
+
+map_Bump Stone740_nmap.png
+
+map_Ns Stone740_spec.png
+
+newmtl Trunk1Mtl
+Material Color
+Ka 0.20471 0.106156 0.0581872
+Kd 0.20471 0.106156 0.0581872
+Ks 0.011239 0.00582818 0.00319459 
+
+d 1
+
+Ns 0
+
+map_Ka Trunk1_diff.png
+map_Kd Trunk1_diff.png
+map_d Trunk1_diff.png
+
+map_Bump Trunk1_nmap.png
+
+map_Ns Trunk1_spec.png
+
+newmtl Stone16Mtl
+Material Color
+Ka 0.464741 0.65237 0.781751
+Kd 0.464741 0.65237 0.781751
+Ks 0.0291602 0.040933 0.049051 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Part1Mtl
+Material Color
+Ka 0.88318 0.804559 0.579547
+Kd 0.88318 0.804559 0.579547
+Ks 0.0554152 0.0504821 0.0363637 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Pole2Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0249077 0.0245727 0.025585 
+
+d 1
+
+Ns 0
+
+map_Ka Pole1_diff.png
+map_Kd Pole1_diff.png
+map_d Pole1_diff.png
+
+map_Bump Pole1_nmap.png
+
+map_Ns Pole1_spec.png
+
+newmtl Stone650Mtl
+Material Color
+Ka 0.851252 0.827726 0.827726
+Kd 0.851252 0.827726 0.827726
+Ks 0.0333824 0.0324598 0.0324598 
+
+d 1
+
+Ns 0
+
+map_Ka Stone650_diff.png
+map_Kd Stone650_diff.png
+map_d Stone650_diff.png
+
+map_Bump Stone650_nmap.png
+
+map_Ns Stone650_spec.png
+
+newmtl Rim4Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.0494072 0.0451216 0.0483159 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Part2Mtl
+Material Color
+Ka 0.103634 0.108711 0.14198
+Kd 0.103634 0.108711 0.14198
+Ks 0.0410472 0.0430581 0.0562353 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Leaf3Mtl
+Material Color
+Ka 0.0169881 0.215764 0.0600316
+Kd 0.0169881 0.215764 0.0600316
+Ks 0.000466339 0.00592294 0.00164793 
+
+d 1
+
+Ns 0
+
+map_Ka Leaf1_diff.png
+map_Kd Leaf1_diff.png
+map_d Leaf1_diff.png
+
+map_Bump Leaf1_nmap.png
+
+map_Ns Leaf1_spec.png
+
+newmtl Part11Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.000162248 0.000162248 0.000162248 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Doorknob1Mtl
+Material Color
+Ka 0.20471 0.106156 0.0581872
+Kd 0.20471 0.106156 0.0581872
+Ks 0.0128446 0.00666077 0.00365096 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Lightpart1Mtl
+Material Color
+Ka 1 0.612066 0.325037
+Kd 1 0.612066 0.325037
+Ks 0.145098 0.0888095 0.0471622 
+
+d 0.501961
+
+Ns 0
+
+map_Ka Lightpart1_diff.png
+map_Kd Lightpart1_diff.png
+map_d Lightpart1_diff.png
+
+map_Bump Lightpart1_nmap.png
+
+map_Ns Lightpart1_spec.png
+
+newmtl Stone29Mtl
+Material Color
+Ka 0.306635 0.193972 0.186989
+Kd 0.306635 0.193972 0.186989
+Ks 0.0192398 0.0121708 0.0117326 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Handle2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Handle2_diff.png
+map_Kd Handle2_diff.png
+map_d Handle2_diff.png
+
+newmtl Water3Mtl
+Material Color
+Ka 0 0.280124 0.339223
+Kd 0 0.280124 0.339223
+Ks 0 0.110951 0.134359 
+
+d 0.803922
+
+Ns 255
+
+map_Bump Water1_nmap.png
+
+map_Ns Water1_spec.png
+
+newmtl Glass1Mtl
+Material Color
+Ka 0.157281 0.325037 0.598942
+Kd 0.157281 0.325037 0.598942
+Ks 0.0622955 0.12874 0.237228 
+
+d 0.2
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Doorpart1Mtl
+Material Color
+Ka 0.306635 0.193972 0.186989
+Kd 0.306635 0.193972 0.186989
+Ks 0.121451 0.0768282 0.0740621 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Leaf1Mtl
+Material Color
+Ka 0.0677246 0.315763 0.0677246
+Kd 0.0677246 0.315763 0.0677246
+Ks 0.00185911 0.008668 0.00185911 
+
+d 1
+
+Ns 0
+
+map_Ka Leaf1_diff.png
+map_Kd Leaf1_diff.png
+map_d Leaf1_diff.png
+
+map_Bump Leaf1_nmap.png
+
+map_Ns Leaf1_spec.png
+
+newmtl Part17Mtl
+Material Color
+Ka 0.940601 0.940601 0.940601
+Kd 0.940601 0.940601 0.940601
+Ks 0.822565 0.822565 0.822565 
+
+d 1
+
+Ns 0
+
+map_Ka Part17_diff.png
+map_Kd Part17_diff.png
+map_d Part17_diff.png
+
+map_Bump Part17_nmap.png
+
+map_Ns Part17_spec.png
+
+newmtl Handle1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0234425 0.0231273 0.02408 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Part3Mtl
+Material Color
+Ka 0.598942 0.529523 0.373615
+Kd 0.598942 0.529523 0.373615
+Ks 0.0375807 0.033225 0.0234425 
+
+d 1
+
+Ns 0
+
+map_Ka Part1_diff.png
+map_Kd Part1_diff.png
+map_d Part1_diff.png
+
+map_Bump Part1_nmap.png
+
+map_Ns Part1_spec.png
+
+newmtl Centerpiece1Mtl
+Material Color
+Ka 0.353741 0.363604 0.420508
+Kd 0.353741 0.363604 0.420508
+Ks 0.140109 0.144016 0.166554 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Exteriordoorframe1Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.00782688 0.00714798 0.00765401 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
+newmtl Part16Mtl
+Material Color
+Ka 0.598942 0.605484 0.645555
+Kd 0.598942 0.605484 0.645555
+Ks 0.0258367 0.0261189 0.0278475 
+
+d 1
+
+Ns 0
+
+map_Ka Part16_diff.png
+map_Kd Part16_diff.png
+map_d Part16_diff.png
+
+map_Bump Part16_nmap.png
+
+map_Ns Part16_spec.png
+
+newmtl Spawnlocation2Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Spawnlocation2_diff.png
+map_Kd Spawnlocation2_diff.png
+map_d Spawnlocation2_diff.png
+
+newmtl Window114Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0542108 0.0534818 0.055685 
+
+d 1
+
+Ns 0
+
+map_Ka Lightpart1_diff.png
+map_Kd Lightpart1_diff.png
+map_d Lightpart1_diff.png
+
+map_Bump Lightpart1_nmap.png
+
+map_Ns Lightpart1_spec.png
+
+newmtl Part40Mtl
+Material Color
+Ka 0.124741 0.113921 0.121986
+Kd 0.124741 0.113921 0.121986
+Ks 0.0146754 0.0134025 0.0143513 
+
+d 1
+
+Ns 0
+
+map_Ka Part40_diff.png
+map_Kd Part40_diff.png
+map_d Part40_diff.png
+
+map_Bump Part40_nmap.png
+
+map_Ns Part40_spec.png
+
+newmtl Exteriordoorpart1Mtl
+Material Color
+Ka 0.00258583 0.00258583 0.00258583
+Kd 0.00258583 0.00258583 0.00258583
+Ks 0.00102419 0.00102419 0.00102419 
+
+d 1
+
+Ns 0
+
+map_Ka Handle1_diff.png
+map_Kd Handle1_diff.png
+map_d Handle1_diff.png
+
+map_Bump Handle1_nmap.png
+
